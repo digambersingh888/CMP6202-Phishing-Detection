@@ -26,7 +26,7 @@ Original file: 11,055 records, 30 features plus target Result; 5,206 exact dupli
 - `results/`: raw saved metrics, feature profiles and tuning results.
 
 ## Academic integrity
-This notebook was developed with assistance from OpenAI ChatGPT. The coursework report must disclose the role of AI for project planning, code preparation, analysis interpretation and draft writing. Results here were taken from an executed Colab run; they should be reproduced and checked by the submitting student. Personal certificates and student identifiers are intentionally not included in this public repository.
+OpenAI ChatGPT was used to help understand the assignment requirements, develop and improve Python code, review model results, including graphs and explanations. The results were generated using Google Colab and checked against the saved outputs
 
 ## Further evidence charts
 Two additional figures in `figures/` (`dataset_quality_audit.png` and `held_out_error_types.png`) are derived from the saved raw data and model summary. Their exact counts and interpretation are documented in `RESULTS_EXPLAINED.md`.
